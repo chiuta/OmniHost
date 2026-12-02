@@ -78,7 +78,7 @@ Descărcați `index.html` (și folderul `vendor/`, care conține `jsQR.js` pentr
 
 ## Licență
 
-MIT — vezi fișierul LICENSE. Pagina „Licenses” din aplicație, antetul fișierului și textele din wiki spun același lucru (MIT). Componentele terțe (de ex. jsQR, qrcodejs) rămân sub licențele lor proprii, listate în pagina „Licenses”. NOTICE: lista completă a componentelor terțe încorporate (jsQR 1.4.0 Apache-2.0; fonturile JetBrains Mono, DM Sans, Playfair Display sub SIL OFL 1.1; sigla Trade-Free; servicii online) cu versiuni și drepturi de autor este în [NOTICE.md](NOTICE.md).
+Apache-2.0 — vezi fișierul LICENSE. Pagina „Licenses” din aplicație, antetul fișierului și textele din wiki spun același lucru (Apache-2.0). Componentele terțe (de ex. jsQR, qrcodejs) rămân sub licențele lor proprii, listate în pagina „Licenses”. NOTICE: lista completă a componentelor terțe încorporate (jsQR 1.4.0 Apache-2.0; fonturile JetBrains Mono, DM Sans, Playfair Display sub SIL OFL 1.1; sigla Trade-Free; servicii online) cu versiuni și drepturi de autor este în [NOTICE.md](NOTICE.md).
 
 ## Audit
 

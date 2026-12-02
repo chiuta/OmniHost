@@ -73,7 +73,7 @@ Téléchargez `index.html` (et le dossier `vendor/`, qui contient `jsQR.js` pour
 
 ## Licence
 
-MIT — voir le fichier LICENSE. La page « Licenses » de l'application, l'en-tête du fichier et les textes du wiki disent la même chose (MIT). Les composants tiers (p. ex. jsQR, qrcodejs) restent sous leurs propres licences, listées sur la page « Licenses ». NOTICE : la liste complète des composants tiers intégrés (jsQR 1.4.0 Apache-2.0 ; les polices JetBrains Mono, DM Sans, Playfair Display sous SIL OFL 1.1 ; le logo Trade-Free ; services en ligne) avec versions et droits d'auteur se trouve dans [NOTICE.md](NOTICE.md).
+Apache-2.0 — voir le fichier LICENSE. La page « Licenses » de l'application, l'en-tête du fichier et les textes du wiki disent la même chose (Apache-2.0). Les composants tiers (p. ex. jsQR, qrcodejs) restent sous leurs propres licences, listées sur la page « Licenses ». NOTICE : la liste complète des composants tiers intégrés (jsQR 1.4.0 Apache-2.0 ; les polices JetBrains Mono, DM Sans, Playfair Display sous SIL OFL 1.1 ; le logo Trade-Free ; services en ligne) avec versions et droits d'auteur se trouve dans [NOTICE.md](NOTICE.md).
 
 ## Audit
 
