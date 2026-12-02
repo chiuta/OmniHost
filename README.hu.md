@@ -73,7 +73,7 @@ Töltsd le az `index.html` fájlt (és a `vendor/` mappát, amely a QR-olvasóho
 
 ## Licenc
 
-MIT — lásd a LICENSE fájlt. Az alkalmazás „Licenses” oldala, a fájl fejléce és a wiki szövegei ugyanezt mondják (MIT). A harmadik felek komponensei (pl. jsQR, qrcodejs) a saját licencük alatt maradnak, amelyeket a „Licenses” oldal sorol fel. NOTICE: a beágyazott külső komponensek teljes listája (jsQR 1.4.0 Apache-2.0; a JetBrains Mono, DM Sans, Playfair Display betűtípusok SIL OFL 1.1 alatt; a Trade-Free logó; online szolgáltatások) verziókkal és szerzői jogi adatokkal a [NOTICE.md](NOTICE.md) fájlban van.
+Apache-2.0 — lásd a LICENSE fájlt. Az alkalmazás „Licenses” oldala, a fájl fejléce és a wiki szövegei ugyanezt mondják (MIT). A harmadik felek komponensei (pl. jsQR, qrcodejs) a saját licencük alatt maradnak, amelyeket a „Licenses” oldal sorol fel. NOTICE: a beágyazott külső komponensek teljes listája (jsQR 1.4.0 Apache-2.0; a JetBrains Mono, DM Sans, Playfair Display betűtípusok SIL OFL 1.1 alatt; a Trade-Free logó; online szolgáltatások) verziókkal és szerzői jogi adatokkal a [NOTICE.md](NOTICE.md) fájlban van.
 
 ## Audit
 

@@ -127,7 +127,7 @@ Alexio — Alexandru-Ionuț Chiuță. Contact : alexio@trom.tf
 
 ## Résumé
 
-OmniHost est une suite personnelle de productivité « quine » monofichier (notes, planificateur, finances, apprentissage, outils, sécurité et plus encore ; 30 thèmes ; interface en 71 langues). Les données résident dans le fichier HTML et dans localStorage (`omnihost_db`) ; « Save » télécharge une copie avec les données intégrées. L'usage du réseau se limite à Open-Meteo (météo du tableau de bord, opt-in), dictionaryapi.dev (dictionnaire) et MyMemory (traduction). Licence MIT.
+OmniHost est une suite personnelle de productivité « quine » monofichier (notes, planificateur, finances, apprentissage, outils, sécurité et plus encore ; 30 thèmes ; interface en 71 langues). Les données résident dans le fichier HTML et dans localStorage (`omnihost_db`) ; « Save » télécharge une copie avec les données intégrées. L'usage du réseau se limite à Open-Meteo (météo du tableau de bord, opt-in), dictionaryapi.dev (dictionnaire) et MyMemory (traduction). Licence Apache-2.0.
 
 ### 1.3.5 — 2026-10-22
 - Accessibilité et mobile : un seul H1 par page (les titres Markdown deviennent H2), textes d'au moins 12 px et cibles tactiles d'au moins 24 px.

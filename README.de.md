@@ -73,7 +73,7 @@ Lade `index.html` herunter (und den Ordner `vendor/`, der `jsQR.js` für den QR-
 
 ## Lizenz
 
-MIT — siehe Datei LICENSE. Die Seite „Licenses“ der App, der Dateikopf und die Wiki-Texte sagen dasselbe (MIT). Komponenten Dritter (z. B. jsQR, qrcodejs) bleiben unter ihren eigenen Lizenzen, aufgeführt auf der Seite „Licenses“. NOTICE: Die vollständige Liste der eingebetteten Drittkomponenten (jsQR 1.4.0 Apache-2.0; die Schriften JetBrains Mono, DM Sans, Playfair Display unter SIL OFL 1.1; das Trade-Free-Logo; Online-Dienste) mit Versionen und Urheberrechten steht in [NOTICE.md](NOTICE.md).
+Apache-2.0 — siehe Datei LICENSE. Die Seite „Licenses“ der App, der Dateikopf und die Wiki-Texte sagen dasselbe (MIT). Komponenten Dritter (z. B. jsQR, qrcodejs) bleiben unter ihren eigenen Lizenzen, aufgeführt auf der Seite „Licenses“. NOTICE: Die vollständige Liste der eingebetteten Drittkomponenten (jsQR 1.4.0 Apache-2.0; die Schriften JetBrains Mono, DM Sans, Playfair Display unter SIL OFL 1.1; das Trade-Free-Logo; Online-Dienste) mit Versionen und Urheberrechten steht in [NOTICE.md](NOTICE.md).
 
 ## Audit
 

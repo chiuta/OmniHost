@@ -73,7 +73,7 @@ Scarica `index.html` (e la cartella `vendor/`, che contiene `jsQR.js` per lo sca
 
 ## Licenza
 
-MIT — vedi il file LICENSE. La pagina «Licenses» dell'app, l'intestazione del file e i testi della wiki dicono la stessa cosa (MIT). I componenti di terzi (ad es. jsQR, qrcodejs) restano sotto le proprie licenze, elencate nella pagina «Licenses». NOTICE: l'elenco completo dei componenti di terzi incorporati (jsQR 1.4.0 Apache-2.0; i font JetBrains Mono, DM Sans, Playfair Display con SIL OFL 1.1; il logo Trade-Free; servizi online) con versioni e copyright è in [NOTICE.md](NOTICE.md).
+Apache-2.0 — vedi il file LICENSE. La pagina «Licenses» dell'app, l'intestazione del file e i testi della wiki dicono la stessa cosa (MIT). I componenti di terzi (ad es. jsQR, qrcodejs) restano sotto le proprie licenze, elencate nella pagina «Licenses». NOTICE: l'elenco completo dei componenti di terzi incorporati (jsQR 1.4.0 Apache-2.0; i font JetBrains Mono, DM Sans, Playfair Display con SIL OFL 1.1; il logo Trade-Free; servizi online) con versioni e copyright è in [NOTICE.md](NOTICE.md).
 
 ## Audit
 
@@ -127,7 +127,7 @@ Alexio — Alexandru-Ionuț Chiuță. Contatto: alexio@trom.tf
 
 ## Riepilogo
 
-OmniHost è una suite personale di produttività «quine» in un unico file (note, pianificatore, finanze, apprendimento, strumenti, sicurezza e altro; 30 temi; interfaccia in 71 lingue). I dati risiedono nel file HTML e in localStorage (`omnihost_db`); «Save» scarica una copia con i dati incorporati. L'uso della rete è limitato a Open-Meteo (meteo della dashboard, opt-in), dictionaryapi.dev (dizionario) e MyMemory (traduzione). Licenza MIT.
+OmniHost è una suite personale di produttività «quine» in un unico file (note, pianificatore, finanze, apprendimento, strumenti, sicurezza e altro; 30 temi; interfaccia in 71 lingue). I dati risiedono nel file HTML e in localStorage (`omnihost_db`); «Save» scarica una copia con i dati incorporati. L'uso della rete è limitato a Open-Meteo (meteo della dashboard, opt-in), dictionaryapi.dev (dizionario) e MyMemory (traduzione). Licenza Apache-2.0.
 
 ### 1.3.5 — 2026-10-22
 - Accessibilità e mobile: un solo H1 per pagina (i titoli Markdown diventano H2), testi di almeno 12 px e target tattili di almeno 24 px.

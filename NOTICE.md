@@ -2,7 +2,7 @@
 
 OmniHost is a single-file app (`index.html`). This file lists every third-party component that is **embedded** in it or shipped next to it, with version, author and license. Nothing is loaded from a CDN at run time.
 
-OmniHost's own code is MIT-licensed (see `LICENSE`), Copyright (c) 2026 Alexandru-Ionuț Chiuță (Alexio).
+OmniHost's own code is Apache-2.0-licensed (see `LICENSE`), Copyright (c) 2026 Alexandru-Ionuț Chiuță (Alexio).
 
 ## Embedded / bundled components
 
