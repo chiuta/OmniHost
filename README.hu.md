@@ -127,7 +127,7 @@ Alexio — Alexandru-Ionuț Chiuță. Kapcsolat: alexio@trom.tf
 
 ## Összefoglaló
 
-Az OmniHost egy egyfájlos „quine” személyes termelékenységi csomag (jegyzetek, tervező, pénzügyek, tanulás, eszközök, biztonság és még sok más; 30 téma; felület 71 nyelven). Az adatok a HTML-fájlban és a localStorage-ban (`omnihost_db`) élnek; a „Save” letölti a beágyazott adatokat tartalmazó másolatot. A hálózathasználat az Open-Meteóra (műszerfal-időjárás, opt-in), a dictionaryapi.dev-re (szótár) és a MyMemoryra (fordítás) korlátozódik. MIT licenc.
+Az OmniHost egy egyfájlos „quine” személyes termelékenységi csomag (jegyzetek, tervező, pénzügyek, tanulás, eszközök, biztonság és még sok más; 30 téma; felület 71 nyelven). Az adatok a HTML-fájlban és a localStorage-ban (`omnihost_db`) élnek; a „Save” letölti a beágyazott adatokat tartalmazó másolatot. A hálózathasználat az Open-Meteóra (műszerfal-időjárás, opt-in), a dictionaryapi.dev-re (szótár) és a MyMemoryra (fordítás) korlátozódik. Apache-2.0 licenc.
 
 ### 1.3.5 — 2026-10-22
 - Hozzáférhetőség és mobil: oldalanként egyetlen H1 (a Markdown-címsorok H2-vé válnak), legalább 12 px-es szövegek és legalább 24 px-es érintési célok.

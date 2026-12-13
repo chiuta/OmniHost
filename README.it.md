@@ -73,7 +73,7 @@ Scarica `index.html` (e la cartella `vendor/`, che contiene `jsQR.js` per lo sca
 
 ## Licenza
 
-Apache-2.0 — vedi il file LICENSE. La pagina «Licenses» dell'app, l'intestazione del file e i testi della wiki dicono la stessa cosa (MIT). I componenti di terzi (ad es. jsQR, qrcodejs) restano sotto le proprie licenze, elencate nella pagina «Licenses». NOTICE: l'elenco completo dei componenti di terzi incorporati (jsQR 1.4.0 Apache-2.0; i font JetBrains Mono, DM Sans, Playfair Display con SIL OFL 1.1; il logo Trade-Free; servizi online) con versioni e copyright è in [NOTICE.md](NOTICE.md).
+Apache-2.0 — vedi il file LICENSE. La pagina «Licenses» dell'app, l'intestazione del file e i testi della wiki dicono la stessa cosa (Apache-2.0). I componenti di terzi (ad es. jsQR, qrcodejs) restano sotto le proprie licenze, elencate nella pagina «Licenses». NOTICE: l'elenco completo dei componenti di terzi incorporati (jsQR 1.4.0 Apache-2.0; i font JetBrains Mono, DM Sans, Playfair Display con SIL OFL 1.1; il logo Trade-Free; servizi online) con versioni e copyright è in [NOTICE.md](NOTICE.md).
 
 ## Audit
 

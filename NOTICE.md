@@ -12,7 +12,7 @@ OmniHost's own code is Apache-2.0-licensed (see `LICENSE`), Copyright (c) 2026 A
 | JetBrains Mono (weights 300/400/500/700, latin + latin-ext, woff2, base64 in `index.html`) | 2.211 | fonts | SIL OFL 1.1 | 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono) |
 | DM Sans (weights 300/400/500/700, latin + latin-ext, woff2, base64) | 4.004 (gftools 0.9.30) | fonts | SIL OFL 1.1 | 2014 The DM Sans Project Authors (https://github.com/googlefonts/dm-fonts) |
 | Playfair Display (weights 700/900, latin + latin-ext, woff2, base64) | 1.203 | fonts | SIL OFL 1.1 | 2017 The Playfair Display Project Authors (https://github.com/clauseggers/Playfair-Display), Reserved Font Name "Playfair Display" |
-| fff-kit modules `core`, `dialog`, `label`, `bundle`, `search` | see `app.json` | inline scripts | MIT | 2026 Alexandru-Ionuț Chiuță (Alexio) - the author's own code |
+| fff-kit modules `core`, `dialog`, `label`, `bundle`, `search` | see `app.json` | inline scripts | Apache-2.0 | 2026 Alexandru-Ionuț Chiuță (Alexio) - the author's own code |
 | Trade-Free logo (JPEG, ~14 KB, base64) | - | footer / licenses page | license not specified by its source (TROM, https://trom.tf) | TROM - used as a badge, see https://trom.tf |
 
 ### jsQR
