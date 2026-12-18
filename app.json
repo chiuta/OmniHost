@@ -46,8 +46,8 @@
   "storageKeys": [
     "omnihost_db"
   ],
-  "sizeBytes": 4490553,
-  "sha256": "a376669374ae27f6f9c7d9e46ee3082e7432e2a92dc2eb03b83e9f688b43d880",
+  "sizeBytes": 4491874,
+  "sha256": "3a437fec6ebae260a751546acc46a9cf3a880342ad7f8042534730f762f329a2",
   "csp": {
     "present": true,
     "directives": {
