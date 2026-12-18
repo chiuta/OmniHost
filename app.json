@@ -46,8 +46,8 @@
   "storageKeys": [
     "omnihost_db"
   ],
-  "sizeBytes": 4457820,
-  "sha256": "5f0ab9237af0882bc3e55f2a1501103e928223006c6eed6ccf4e50c057e49d51",
+  "sizeBytes": 4488938,
+  "sha256": "1041f24d2b5ae6be8f2e96405b4e0f6417ba4c7802d6477854c51ce88b470b6c",
   "csp": {
     "present": true,
     "directives": {
@@ -93,6 +93,7 @@
       "share",
       "ux",
       "label",
+      "quality",
       "bundle",
       "qr",
       "p2p",
@@ -103,7 +104,7 @@
     ]
   },
   "kit": {
-    "version": "1.8.2",
+    "version": "1.8.3",
     "modules": [
       "core",
       "dialog",
@@ -113,6 +114,7 @@
       "share",
       "ux",
       "label",
+      "quality",
       "bundle",
       "qr",
       "p2p",
@@ -124,5 +126,16 @@
   },
   "selfSerializing": true,
   "selfModifying": true,
-  "egressNote": "Datele rămân local. Cereri externe (dicționar, traducere, vreme/geocodare) pleacă doar când folosiți modulele respective."
+  "egressNote": "Datele rămân local. Cereri externe (dicționar, traducere, vreme/geocodare) pleacă doar când folosiți modulele respective.",
+  "quality": {
+    "scores": {
+      "perf": 37,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 100
+    },
+    "date": "2026-12-18",
+    "tool": "Lighthouse 12.8.2",
+    "note": "emulare mobil, rețea 4G încetinită, server local fără compresie"
+  }
 }
