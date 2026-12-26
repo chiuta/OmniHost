@@ -2,8 +2,8 @@
   "schema": 1,
   "slug": "omnihost",
   "name": "OmniHost — Single-File Sovereignty",
-  "version": "2.4.5",
-  "updated": "2026-12-13",
+  "version": "2.5.0",
+  "updated": "2026-12-26",
   "description": "A personal productivity suite in a single HTML file: notes, planner, finance, learning, tools and many more modules, inspired by YunoHost.",
   "egress": [
     {
@@ -46,8 +46,8 @@
   "storageKeys": [
     "omnihost_db"
   ],
-  "sizeBytes": 4496875,
-  "sha256": "816a25a64113ce752f151bbd1d46b7b9a727f989fe2e5afde1eabdd62213ddf7",
+  "sizeBytes": 4502317,
+  "sha256": "3d6141fc6dbc96d78f1fb1538ee4711d6492d2792a53f108b9a294a349217110",
   "csp": {
     "present": true,
     "directives": {
@@ -60,7 +60,7 @@
       "base-uri": "'self'",
       "form-action": "'self'",
       "worker-src": "'self' blob:",
-      "script-src": "'self' blob: sha256×11",
+      "script-src": "'self' blob: sha256×12",
       "connect-src": "'self' https://api.dictionaryapi.dev https://api.mymemory.translated.net https://geocoding-api.open-meteo.com https://api.open-meteo.com",
       "upgrade-insecure-requests": "''"
     },

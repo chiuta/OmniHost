@@ -2,7 +2,7 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · **Español** · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
-**Versión:** 2.4.5 · **Última actualización:** 2026-12-13
+**Versión:** 2.5.0 · **Última actualización:** 2026-12-26
 
 **Estado:** estable · **Offline:** requiere Internet para el tiempo, el diccionario y la traducción (solo a petición)
 
@@ -62,6 +62,7 @@ Las barras laterales agrupan los módulos (con el número de elementos que muest
 - **Contraseñas y secretos:** los módulos Security/Passwords/TOTP guardan los datos como texto plano en el objeto JSON del archivo y en `localStorage` (`omnihost_db`); el módulo «Encrypt» es independiente. La protección en el navegador es solo cosmética (la nota aparece también en la página Passwords). Las entradas de ejemplo son credenciales de prueba públicas (las claves Stripe de la documentación se sustituyeron por un marcador de posición). No guardes aquí contraseñas importantes en un ordenador compartido y no distribuyas el archivo guardado.
 - Los enlaces a otros sitios (p. ej. github.com, trade-free.org, apps.yunohost.org) solo se abren al hacer clic.
 - Sin analítica, cuenta ni servidor propio.
+- Aviso de versión nueva (solo con http/https): al cargar y al volver a la pestaña, la página lee `app.json` de su propio servidor, no envía datos y muestra una barra con «Actualizar» / «Más tarde». Abierta desde el disco (`file://`), incluida una copia guardada, no hace nada.
 
 ## Advertencia
 

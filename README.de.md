@@ -2,7 +2,7 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · **Deutsch** · [Magyar](README.hu.md)
 
-**Version:** 2.4.5 · **Zuletzt aktualisiert:** 2026-12-13
+**Version:** 2.5.0 · **Zuletzt aktualisiert:** 2026-12-26
 
 **Status:** stabil · **Offline:** braucht Internet für Wetter, Wörterbuch und Übersetzung (nur auf Anfrage)
 
@@ -62,6 +62,7 @@ Die Seitenleisten gruppieren die Module (mit der in der App angezeigten Anzahl d
 - **Passwörter und Geheimnisse:** Die Module Security/Passwords/TOTP halten die Daten als Klartext im JSON-Objekt in der Datei und in `localStorage` (`omnihost_db`); das Modul „Encrypt“ ist getrennt. Der Schutz im Browser ist nur kosmetisch (der Hinweis erscheint auch auf der Seite Passwords). Die Beispieleinträge sind öffentliche Testzugangsdaten (die Stripe-Schlüssel aus der Dokumentation wurden durch einen Platzhalter ersetzt). Speichere hier keine wichtigen Passwörter auf einem gemeinsam genutzten Computer und gib die gespeicherte Datei nicht weiter.
 - Links zu anderen Websites (z. B. github.com, trade-free.org, apps.yunohost.org) öffnen sich nur per Klick.
 - Keine Analytics, kein Konto, kein eigener Server.
+- Hinweis auf neue Versionen (nur über http/https): Beim Laden und bei der Rückkehr zum Tab liest die Seite `app.json` vom eigenen Server, sendet keine Daten und zeigt eine Leiste mit „Aktualisieren“ / „Später“. Von der Festplatte geöffnet (`file://`), auch als gespeicherte Kopie, tut sie nichts.
 
 ## Hinweis
 

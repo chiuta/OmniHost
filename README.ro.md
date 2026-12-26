@@ -2,7 +2,7 @@
 
 [English](README.md) · **Română** · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
-**Versiune:** 2.4.5 · **Ultima actualizare:** 2026-12-13
+**Versiune:** 2.5.0 · **Ultima actualizare:** 2026-12-26
 
 **Stare:** stabil · **Offline:** cere internet pentru vremea, dicționarul și traducerea (doar la cerere)
 
@@ -67,6 +67,7 @@ Barele laterale grupează modulele (cu numărul de elemente afișat în aplicaț
 - **Parole și secrete:** modulele Security/Passwords/TOTP păstrează datele ca text simplu în obiectul JSON din fișier și în `localStorage` (`omnihost_db`); modulul „Encrypt" este separat. Protecția din browser este doar cosmetică (nota apare și în pagina Passwords). Intrările de exemplu sunt credențiale de test publice (cheile Stripe din documentație au fost înlocuite cu un placeholder). Nu stocați aici parole importante pe un calculator partajat și nu distribuiți fișierul salvat.
 - Linkurile către alte site-uri (de ex. github.com, trade-free.org, apps.yunohost.org) se deschid doar la clic.
 - Fără analitice, cont sau server propriu.
+- Anunț de versiune nouă (doar pe http/https): la încărcare și la revenirea în filă, pagina citește `app.json` de pe propriul server, nu trimite date și afișează o bară cu „Actualizează” / „Mai târziu”. Deschisă de pe disc (`file://`), inclusiv o copie salvată, nu face nimic.
 
 ## Avertisment
 

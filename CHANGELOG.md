@@ -2,6 +2,12 @@
 
 Format: [SemVer](https://semver.org/lang/ro/) (MAJOR.MINOR.PATCH). Istoricul complet al versiunilor anterioare este în secțiunea „Istoric / Changelog” din [README.ro.md](README.ro.md).
 
+## 2.5.0 — 2026-12-26
+
+- Nou: anunț de versiune nouă. Pe http/https, la încărcare și la revenirea în filă, pagina compară versiunea ei cu cea din `app.json` de pe același server și, dacă există una mai nouă, afișează o bară cu „Actualizează” (reîncarcă ocolind cache-ul) și „Mai târziu”, în 8 limbi. Pe `file://` (deci și în copiile salvate deschise de pe disc) nu face nimic.
+- Dacă datele din filă nu au putut fi păstrate în browser (cotă depășită, stocare blocată), primul clic pe „Actualizează” doar avertizează să salvezi fișierul.
+- Copia salvată cu „Save” rămâne curată: bara stă într-un shadow root, pe care `outerHTML` nu îl serializează. Fără service worker; CSP neschimbată, în afară de hash-ul scriptului nou.
+
 ## 2.4.5 — 2026-12-13
 
 - Reparat: aplicația nu mai pornea. După modificarea textului de licență din scriptul principal, hash-ul lui SHA-256 nu mai fusese recalculat în Content-Security-Policy, așa că browserul bloca tot scriptul aplicației (pagina rămânea goală, fără module). Hash-ul a fost recalculat (`fixcsp`); verificat în Chrome headless: fără încălcări CSP, fără erori în consolă.

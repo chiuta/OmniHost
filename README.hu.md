@@ -2,7 +2,7 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · **Magyar**
 
-**Verzió:** 2.4.5 · **Utolsó frissítés:** 2026-12-13
+**Verzió:** 2.5.0 · **Utolsó frissítés:** 2026-12-26
 
 **Állapot:** stabil · **Offline:** internet szükséges ehhez: az időjárás, a szótár és a fordítás (csak kérésre)
 
@@ -62,6 +62,7 @@ Az oldalsávok csoportosítják a modulokat (az alkalmazásban megjelenített el
 - **Jelszavak és titkok:** a Security/Passwords/TOTP modulok az adatokat egyszerű szövegként tárolják a fájlban lévő JSON-objektumban és a `localStorage`-ban (`omnihost_db`); az „Encrypt” modul különálló. A böngészőben nyújtott védelem csak kozmetikai (a megjegyzés a Passwords oldalon is megjelenik). A példabejegyzések nyilvános tesztbejelentkezési adatok (a dokumentációból származó Stripe-kulcsokat helyőrzőre cseréltük). Ne tárolj itt fontos jelszavakat megosztott számítógépen, és ne terjeszd a mentett fájlt.
 - A más webhelyekre mutató hivatkozások (pl. github.com, trade-free.org, apps.yunohost.org) csak kattintásra nyílnak meg.
 - Nincs analitika, fiók vagy saját szerver.
+- Értesítés új verzióról (csak http/https esetén): betöltéskor és a lapra való visszatéréskor az oldal a saját szerveréről olvassa be az `app.json` fájlt, adatot nem küld, és egy sávot jelenít meg „Frissítés” / „Később” gombokkal. Lemezről megnyitva (`file://`), a mentett másolatot is beleértve, nem csinál semmit.
 
 ## Figyelmeztetés
 
