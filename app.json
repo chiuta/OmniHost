@@ -2,7 +2,7 @@
   "schema": 1,
   "slug": "omnihost",
   "name": "OmniHost — Single-File Sovereignty",
-  "version": "2.5.1",
+  "version": "2.5.2",
   "updated": "2026-12-27",
   "description": "A personal productivity suite in a single HTML file: notes, planner, finance, learning, tools and many more modules, inspired by YunoHost.",
   "egress": [
@@ -46,8 +46,8 @@
   "storageKeys": [
     "omnihost_db"
   ],
-  "sizeBytes": 4503076,
-  "sha256": "a9c353f4f273ff29c9587da1ead33f329fc300b661c7312e6dfc568053c5713f",
+  "sizeBytes": 4508239,
+  "sha256": "2a7aded80c1035cc4fe0c087776a73ab54aa68794c1741656f99665a41697166",
   "csp": {
     "present": true,
     "directives": {
@@ -104,7 +104,7 @@
     ]
   },
   "kit": {
-    "version": "1.8.4",
+    "version": "1.8.5",
     "modules": [
       "core",
       "dialog",
