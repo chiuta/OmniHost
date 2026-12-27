@@ -2,6 +2,10 @@
 
 Format: [SemVer](https://semver.org/lang/ro/) (MAJOR.MINOR.PATCH). Istoricul complet al versiunilor anterioare este în secțiunea „Istoric / Changelog” din [README.ro.md](README.ro.md).
 
+## 2.5.1 — 2026-12-27
+
+- «Șterge datele aplicației» golește acum și istoricul (instantaneele locale): la ștergerea cu reîncărcare, datele șterse rămâneau în „mașina timpului” (fff-kit 1.8.4). Dacă ai șters datele înainte de această versiune, apasă butonul încă o dată.
+
 ## 2.5.0 — 2026-12-26
 
 - Nou: anunț de versiune nouă. Pe http/https, la încărcare și la revenirea în filă, pagina compară versiunea ei cu cea din `app.json` de pe același server și, dacă există una mai nouă, afișează o bară cu „Actualizează” (reîncarcă ocolind cache-ul) și „Mai târziu”, în 8 limbi. Pe `file://` (deci și în copiile salvate deschise de pe disc) nu face nimic.
